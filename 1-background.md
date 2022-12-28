@@ -33,7 +33,7 @@ São noves cores no total:
 9. Branco: e as variações mais escuro e mais claro; (O resuldado é o cinza)
 
 
-## As classses da liturgia
+## As classes da liturgia
 
 vou utilizar classes com os nomes em portugues e também com as letras minusculas.
 
