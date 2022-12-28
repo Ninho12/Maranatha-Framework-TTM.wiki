@@ -10,9 +10,9 @@ vai ter dois tipos de gradientes:
 1. O Linear 
 2. O Radial
 
-Com esses dois tipos vou criar varias vairaçẽos.
+Com esses dois tipos vou criar varias vairações.
 
-Vou criar gradientes com a mesma cor só muda a tonalidade. Assim fica mais suave as cores e criar um efeito de que o elemento é 3d.
+Vou criar gradientes com a mesma cor só muda a tonalidade, assim fica mais suave as cores e cria um efeito de que o elemento é 3d.
 
 ## As classes linear
 
