@@ -28,7 +28,7 @@ As classes linear serão assim:
 8. laranja-linear;
 9. branco-linear; 
 
-## As classes radial serão esssas:
+## As classes radial serão essas:
 
 1. preto-radial;
 2. verde-radial;
