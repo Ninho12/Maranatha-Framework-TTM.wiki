@@ -1,6 +1,6 @@
 # Gradientes neste modulo...
 
-Neste modulo do css eu vou criar varias classes sobre gradiente que vai ser gradiente com as cores liturgica e também com as cores em portugues.
+Neste modulo do css eu vou criar varias classes sobre gradiente que vai ser com as cores em portugues.
 
 
 ## Tipos de gradientes
