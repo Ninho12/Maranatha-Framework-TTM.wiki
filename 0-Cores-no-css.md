@@ -5,7 +5,8 @@ São esses:
 2. gradiente;
 3. fontes;
 4. transparentes;
-5. cores;
+5. texturas;
+6. cores;
 
 ## Vou explicar cada uma delas.
 
@@ -17,7 +18,10 @@ São esses:
 
 4. transparentes é para criar fundos transparentes para estilização mordenas;
 
-5. cores é para organizar as importações feita em scss (SASS).
+5. texturas vai ter texturas de imagens 512 pixels que se repete para criação de background
+com imagens bonitas e cheia de estilo;
+
+6. cores é para organizar as importações feita em scss (SASS).
 
 
 ### Pronto esse é um resumo desse modulo do nosso framework.
